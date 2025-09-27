@@ -1,0 +1,25 @@
+# Configuración global
+data:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  flows_parquet: "data/processed/flows.parquet"
+
+features:
+  scaler: "features/scaler.joblib"
+  reducer: "features/umap.joblib"
+  feature_list: "features/feature_list.json"
+
+models:
+  iforest: "models/isolation_forest.joblib"
+  kmeans: "models/kmeans.joblib"
+  dbscan: "models/dbscan.joblib"
+  ae: "models/autoencoder.pt"
+
+scoring:
+  alert_budget: 100
+  threshold_iforest: 0.995  # cuantil del score
+  threshold_recon: 0.99     # AE reconstruction error cuantil
+  min_cluster_size: 10
+
+attack_map: "configs/attack_mapping.yaml"

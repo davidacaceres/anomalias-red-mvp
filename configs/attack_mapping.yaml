@@ -1,0 +1,15 @@
+# Mapeo simple Señal -> Técnica (MITRE ATT&CK)
+# Completar/ajustar en Semana 5 según señales reales en tus datos
+signals:
+  beaconing_suspected:
+    description: "Patrones periódicos de C2 (intervalos y tamaños similares)"
+    techniques: ["T1071.001", "T1071.002", "T1095"]
+  dns_tunneling_suspected:
+    description: "Consultas DNS con alta entropía/subdominios largos/NXDOMAIN elevado"
+    techniques: ["T1071.004"]
+  data_exfil_large_outbound:
+    description: "Volúmenes salientes atípicos hacia destinos no habituales"
+    techniques: ["T1041", "T1048"]
+  lateral_scan_suspected:
+    description: "Fan-out alto en puertos internos críticos"
+    techniques: ["T1021", "T1018"]
